@@ -1,0 +1,1000 @@
+610|A Journey Through Art Vol 10|Jennifer Martinez|1909|Art|978-6-10009
+700|A Journey Through Art Vol 100|Jennifer Martinez|1999|Art|978-6-10099
+620|A Journey Through Art Vol 20|Jennifer Martinez|1919|Art|978-6-10019
+630|A Journey Through Art Vol 30|Jennifer Martinez|1929|Art|978-6-10029
+640|A Journey Through Art Vol 40|Jennifer Martinez|1939|Art|978-6-10039
+650|A Journey Through Art Vol 50|Jennifer Martinez|1949|Art|978-6-10049
+660|A Journey Through Art Vol 60|Jennifer Martinez|1959|Art|978-6-10059
+670|A Journey Through Art Vol 70|Jennifer Martinez|1969|Art|978-6-10069
+680|A Journey Through Art Vol 80|Jennifer Martinez|1979|Art|978-6-10079
+690|A Journey Through Art Vol 90|Jennifer Martinez|1989|Art|978-6-10089
+710|A Journey Through Biography Vol 10|Jennifer Martinez|1909|Biography|978-7-10009
+800|A Journey Through Biography Vol 100|Jennifer Martinez|1999|Biography|978-7-10099
+720|A Journey Through Biography Vol 20|Jennifer Martinez|1919|Biography|978-7-10019
+730|A Journey Through Biography Vol 30|Jennifer Martinez|1929|Biography|978-7-10029
+740|A Journey Through Biography Vol 40|Jennifer Martinez|1939|Biography|978-7-10039
+750|A Journey Through Biography Vol 50|Jennifer Martinez|1949|Biography|978-7-10049
+760|A Journey Through Biography Vol 60|Jennifer Martinez|1959|Biography|978-7-10059
+770|A Journey Through Biography Vol 70|Jennifer Martinez|1969|Biography|978-7-10069
+780|A Journey Through Biography Vol 80|Jennifer Martinez|1979|Biography|978-7-10079
+790|A Journey Through Biography Vol 90|Jennifer Martinez|1989|Biography|978-7-10089
+910|A Journey Through Economics Vol 10|Jennifer Martinez|1909|Economics|978-9-10009
+1000|A Journey Through Economics Vol 100|Jennifer Martinez|1999|Economics|978-9-10099
+920|A Journey Through Economics Vol 20|Jennifer Martinez|1919|Economics|978-9-10019
+930|A Journey Through Economics Vol 30|Jennifer Martinez|1929|Economics|978-9-10029
+940|A Journey Through Economics Vol 40|Jennifer Martinez|1939|Economics|978-9-10039
+950|A Journey Through Economics Vol 50|Jennifer Martinez|1949|Economics|978-9-10049
+960|A Journey Through Economics Vol 60|Jennifer Martinez|1959|Economics|978-9-10059
+970|A Journey Through Economics Vol 70|Jennifer Martinez|1969|Economics|978-9-10069
+980|A Journey Through Economics Vol 80|Jennifer Martinez|1979|Economics|978-9-10079
+990|A Journey Through Economics Vol 90|Jennifer Martinez|1989|Economics|978-9-10089
+10|A Journey Through History Vol 10|Jennifer Martinez|1909|History|978-0-10009
+100|A Journey Through History Vol 100|Jennifer Martinez|1999|History|978-0-10099
+20|A Journey Through History Vol 20|Jennifer Martinez|1919|History|978-0-10019
+30|A Journey Through History Vol 30|Jennifer Martinez|1929|History|978-0-10029
+40|A Journey Through History Vol 40|Jennifer Martinez|1939|History|978-0-10039
+50|A Journey Through History Vol 50|Jennifer Martinez|1949|History|978-0-10049
+60|A Journey Through History Vol 60|Jennifer Martinez|1959|History|978-0-10059
+70|A Journey Through History Vol 70|Jennifer Martinez|1969|History|978-0-10069
+80|A Journey Through History Vol 80|Jennifer Martinez|1979|History|978-0-10079
+90|A Journey Through History Vol 90|Jennifer Martinez|1989|History|978-0-10089
+310|A Journey Through Literature Vol 10|Jennifer Martinez|1909|Literature|978-3-10009
+400|A Journey Through Literature Vol 100|Jennifer Martinez|1999|Literature|978-3-10099
+320|A Journey Through Literature Vol 20|Jennifer Martinez|1919|Literature|978-3-10019
+330|A Journey Through Literature Vol 30|Jennifer Martinez|1929|Literature|978-3-10029
+340|A Journey Through Literature Vol 40|Jennifer Martinez|1939|Literature|978-3-10039
+350|A Journey Through Literature Vol 50|Jennifer Martinez|1949|Literature|978-3-10049
+360|A Journey Through Literature Vol 60|Jennifer Martinez|1959|Literature|978-3-10059
+370|A Journey Through Literature Vol 70|Jennifer Martinez|1969|Literature|978-3-10069
+380|A Journey Through Literature Vol 80|Jennifer Martinez|1979|Literature|978-3-10079
+390|A Journey Through Literature Vol 90|Jennifer Martinez|1989|Literature|978-3-10089
+210|A Journey Through Mathematics Vol 10|Jennifer Martinez|1909|Mathematics|978-2-10009
+300|A Journey Through Mathematics Vol 100|Jennifer Martinez|1999|Mathematics|978-2-10099
+220|A Journey Through Mathematics Vol 20|Jennifer Martinez|1919|Mathematics|978-2-10019
+230|A Journey Through Mathematics Vol 30|Jennifer Martinez|1929|Mathematics|978-2-10029
+240|A Journey Through Mathematics Vol 40|Jennifer Martinez|1939|Mathematics|978-2-10039
+250|A Journey Through Mathematics Vol 50|Jennifer Martinez|1949|Mathematics|978-2-10049
+260|A Journey Through Mathematics Vol 60|Jennifer Martinez|1959|Mathematics|978-2-10059
+270|A Journey Through Mathematics Vol 70|Jennifer Martinez|1969|Mathematics|978-2-10069
+280|A Journey Through Mathematics Vol 80|Jennifer Martinez|1979|Mathematics|978-2-10079
+290|A Journey Through Mathematics Vol 90|Jennifer Martinez|1989|Mathematics|978-2-10089
+410|A Journey Through Philosophy Vol 10|Jennifer Martinez|1909|Philosophy|978-4-10009
+500|A Journey Through Philosophy Vol 100|Jennifer Martinez|1999|Philosophy|978-4-10099
+420|A Journey Through Philosophy Vol 20|Jennifer Martinez|1919|Philosophy|978-4-10019
+430|A Journey Through Philosophy Vol 30|Jennifer Martinez|1929|Philosophy|978-4-10029
+440|A Journey Through Philosophy Vol 40|Jennifer Martinez|1939|Philosophy|978-4-10039
+450|A Journey Through Philosophy Vol 50|Jennifer Martinez|1949|Philosophy|978-4-10049
+460|A Journey Through Philosophy Vol 60|Jennifer Martinez|1959|Philosophy|978-4-10059
+470|A Journey Through Philosophy Vol 70|Jennifer Martinez|1969|Philosophy|978-4-10069
+480|A Journey Through Philosophy Vol 80|Jennifer Martinez|1979|Philosophy|978-4-10079
+490|A Journey Through Philosophy Vol 90|Jennifer Martinez|1989|Philosophy|978-4-10089
+810|A Journey Through Psychology Vol 10|Jennifer Martinez|1909|Psychology|978-8-10009
+900|A Journey Through Psychology Vol 100|Jennifer Martinez|1999|Psychology|978-8-10099
+820|A Journey Through Psychology Vol 20|Jennifer Martinez|1919|Psychology|978-8-10019
+830|A Journey Through Psychology Vol 30|Jennifer Martinez|1929|Psychology|978-8-10029
+840|A Journey Through Psychology Vol 40|Jennifer Martinez|1939|Psychology|978-8-10039
+850|A Journey Through Psychology Vol 50|Jennifer Martinez|1949|Psychology|978-8-10049
+860|A Journey Through Psychology Vol 60|Jennifer Martinez|1959|Psychology|978-8-10059
+870|A Journey Through Psychology Vol 70|Jennifer Martinez|1969|Psychology|978-8-10069
+880|A Journey Through Psychology Vol 80|Jennifer Martinez|1979|Psychology|978-8-10079
+890|A Journey Through Psychology Vol 90|Jennifer Martinez|1989|Psychology|978-8-10089
+110|A Journey Through Science Vol 10|Jennifer Martinez|1909|Science|978-1-10009
+200|A Journey Through Science Vol 100|Jennifer Martinez|1999|Science|978-1-10099
+120|A Journey Through Science Vol 20|Jennifer Martinez|1919|Science|978-1-10019
+130|A Journey Through Science Vol 30|Jennifer Martinez|1929|Science|978-1-10029
+140|A Journey Through Science Vol 40|Jennifer Martinez|1939|Science|978-1-10039
+150|A Journey Through Science Vol 50|Jennifer Martinez|1949|Science|978-1-10049
+160|A Journey Through Science Vol 60|Jennifer Martinez|1959|Science|978-1-10059
+170|A Journey Through Science Vol 70|Jennifer Martinez|1969|Science|978-1-10069
+180|A Journey Through Science Vol 80|Jennifer Martinez|1979|Science|978-1-10079
+190|A Journey Through Science Vol 90|Jennifer Martinez|1989|Science|978-1-10089
+510|A Journey Through Technology Vol 10|Jennifer Martinez|1909|Technology|978-5-10009
+600|A Journey Through Technology Vol 100|Jennifer Martinez|1999|Technology|978-5-10099
+520|A Journey Through Technology Vol 20|Jennifer Martinez|1919|Technology|978-5-10019
+530|A Journey Through Technology Vol 30|Jennifer Martinez|1929|Technology|978-5-10029
+540|A Journey Through Technology Vol 40|Jennifer Martinez|1939|Technology|978-5-10039
+550|A Journey Through Technology Vol 50|Jennifer Martinez|1949|Technology|978-5-10049
+560|A Journey Through Technology Vol 60|Jennifer Martinez|1959|Technology|978-5-10059
+570|A Journey Through Technology Vol 70|Jennifer Martinez|1969|Technology|978-5-10069
+580|A Journey Through Technology Vol 80|Jennifer Martinez|1979|Technology|978-5-10079
+590|A Journey Through Technology Vol 90|Jennifer Martinez|1989|Technology|978-5-10089
+612|Advanced Art Vol 12|Mary Johnson|1911|Art|978-6-10011
+602|Advanced Art Vol 2|Mary Johnson|1901|Art|978-6-10001
+622|Advanced Art Vol 22|Mary Johnson|1921|Art|978-6-10021
+632|Advanced Art Vol 32|Mary Johnson|1931|Art|978-6-10031
+642|Advanced Art Vol 42|Mary Johnson|1941|Art|978-6-10041
+652|Advanced Art Vol 52|Mary Johnson|1951|Art|978-6-10051
+662|Advanced Art Vol 62|Mary Johnson|1961|Art|978-6-10061
+672|Advanced Art Vol 72|Mary Johnson|1971|Art|978-6-10071
+682|Advanced Art Vol 82|Mary Johnson|1981|Art|978-6-10081
+692|Advanced Art Vol 92|Mary Johnson|1991|Art|978-6-10091
+712|Advanced Biography Vol 12|Mary Johnson|1911|Biography|978-7-10011
+702|Advanced Biography Vol 2|Mary Johnson|1901|Biography|978-7-10001
+722|Advanced Biography Vol 22|Mary Johnson|1921|Biography|978-7-10021
+732|Advanced Biography Vol 32|Mary Johnson|1931|Biography|978-7-10031
+742|Advanced Biography Vol 42|Mary Johnson|1941|Biography|978-7-10041
+752|Advanced Biography Vol 52|Mary Johnson|1951|Biography|978-7-10051
+762|Advanced Biography Vol 62|Mary Johnson|1961|Biography|978-7-10061
+772|Advanced Biography Vol 72|Mary Johnson|1971|Biography|978-7-10071
+782|Advanced Biography Vol 82|Mary Johnson|1981|Biography|978-7-10081
+792|Advanced Biography Vol 92|Mary Johnson|1991|Biography|978-7-10091
+912|Advanced Economics Vol 12|Mary Johnson|1911|Economics|978-9-10011
+902|Advanced Economics Vol 2|Mary Johnson|1901|Economics|978-9-10001
+922|Advanced Economics Vol 22|Mary Johnson|1921|Economics|978-9-10021
+932|Advanced Economics Vol 32|Mary Johnson|1931|Economics|978-9-10031
+942|Advanced Economics Vol 42|Mary Johnson|1941|Economics|978-9-10041
+952|Advanced Economics Vol 52|Mary Johnson|1951|Economics|978-9-10051
+962|Advanced Economics Vol 62|Mary Johnson|1961|Economics|978-9-10061
+972|Advanced Economics Vol 72|Mary Johnson|1971|Economics|978-9-10071
+982|Advanced Economics Vol 82|Mary Johnson|1981|Economics|978-9-10081
+992|Advanced Economics Vol 92|Mary Johnson|1991|Economics|978-9-10091
+12|Advanced History Vol 12|Mary Johnson|1911|History|978-0-10011
+2|Advanced History Vol 2|Mary Johnson|1901|History|978-0-10001
+22|Advanced History Vol 22|Mary Johnson|1921|History|978-0-10021
+32|Advanced History Vol 32|Mary Johnson|1931|History|978-0-10031
+42|Advanced History Vol 42|Mary Johnson|1941|History|978-0-10041
+52|Advanced History Vol 52|Mary Johnson|1951|History|978-0-10051
+62|Advanced History Vol 62|Mary Johnson|1961|History|978-0-10061
+72|Advanced History Vol 72|Mary Johnson|1971|History|978-0-10071
+82|Advanced History Vol 82|Mary Johnson|1981|History|978-0-10081
+92|Advanced History Vol 92|Mary Johnson|1991|History|978-0-10091
+312|Advanced Literature Vol 12|Mary Johnson|1911|Literature|978-3-10011
+302|Advanced Literature Vol 2|Mary Johnson|1901|Literature|978-3-10001
+322|Advanced Literature Vol 22|Mary Johnson|1921|Literature|978-3-10021
+332|Advanced Literature Vol 32|Mary Johnson|1931|Literature|978-3-10031
+342|Advanced Literature Vol 42|Mary Johnson|1941|Literature|978-3-10041
+352|Advanced Literature Vol 52|Mary Johnson|1951|Literature|978-3-10051
+362|Advanced Literature Vol 62|Mary Johnson|1961|Literature|978-3-10061
+372|Advanced Literature Vol 72|Mary Johnson|1971|Literature|978-3-10071
+382|Advanced Literature Vol 82|Mary Johnson|1981|Literature|978-3-10081
+392|Advanced Literature Vol 92|Mary Johnson|1991|Literature|978-3-10091
+212|Advanced Mathematics Vol 12|Mary Johnson|1911|Mathematics|978-2-10011
+202|Advanced Mathematics Vol 2|Mary Johnson|1901|Mathematics|978-2-10001
+222|Advanced Mathematics Vol 22|Mary Johnson|1921|Mathematics|978-2-10021
+232|Advanced Mathematics Vol 32|Mary Johnson|1931|Mathematics|978-2-10031
+242|Advanced Mathematics Vol 42|Mary Johnson|1941|Mathematics|978-2-10041
+252|Advanced Mathematics Vol 52|Mary Johnson|1951|Mathematics|978-2-10051
+262|Advanced Mathematics Vol 62|Mary Johnson|1961|Mathematics|978-2-10061
+272|Advanced Mathematics Vol 72|Mary Johnson|1971|Mathematics|978-2-10071
+282|Advanced Mathematics Vol 82|Mary Johnson|1981|Mathematics|978-2-10081
+292|Advanced Mathematics Vol 92|Mary Johnson|1991|Mathematics|978-2-10091
+412|Advanced Philosophy Vol 12|Mary Johnson|1911|Philosophy|978-4-10011
+402|Advanced Philosophy Vol 2|Mary Johnson|1901|Philosophy|978-4-10001
+422|Advanced Philosophy Vol 22|Mary Johnson|1921|Philosophy|978-4-10021
+432|Advanced Philosophy Vol 32|Mary Johnson|1931|Philosophy|978-4-10031
+442|Advanced Philosophy Vol 42|Mary Johnson|1941|Philosophy|978-4-10041
+452|Advanced Philosophy Vol 52|Mary Johnson|1951|Philosophy|978-4-10051
+462|Advanced Philosophy Vol 62|Mary Johnson|1961|Philosophy|978-4-10061
+472|Advanced Philosophy Vol 72|Mary Johnson|1971|Philosophy|978-4-10071
+482|Advanced Philosophy Vol 82|Mary Johnson|1981|Philosophy|978-4-10081
+492|Advanced Philosophy Vol 92|Mary Johnson|1991|Philosophy|978-4-10091
+812|Advanced Psychology Vol 12|Mary Johnson|1911|Psychology|978-8-10011
+802|Advanced Psychology Vol 2|Mary Johnson|1901|Psychology|978-8-10001
+822|Advanced Psychology Vol 22|Mary Johnson|1921|Psychology|978-8-10021
+832|Advanced Psychology Vol 32|Mary Johnson|1931|Psychology|978-8-10031
+842|Advanced Psychology Vol 42|Mary Johnson|1941|Psychology|978-8-10041
+852|Advanced Psychology Vol 52|Mary Johnson|1951|Psychology|978-8-10051
+862|Advanced Psychology Vol 62|Mary Johnson|1961|Psychology|978-8-10061
+872|Advanced Psychology Vol 72|Mary Johnson|1971|Psychology|978-8-10071
+882|Advanced Psychology Vol 82|Mary Johnson|1981|Psychology|978-8-10081
+892|Advanced Psychology Vol 92|Mary Johnson|1991|Psychology|978-8-10091
+112|Advanced Science Vol 12|Mary Johnson|1911|Science|978-1-10011
+102|Advanced Science Vol 2|Mary Johnson|1901|Science|978-1-10001
+122|Advanced Science Vol 22|Mary Johnson|1921|Science|978-1-10021
+132|Advanced Science Vol 32|Mary Johnson|1931|Science|978-1-10031
+142|Advanced Science Vol 42|Mary Johnson|1941|Science|978-1-10041
+152|Advanced Science Vol 52|Mary Johnson|1951|Science|978-1-10051
+162|Advanced Science Vol 62|Mary Johnson|1961|Science|978-1-10061
+172|Advanced Science Vol 72|Mary Johnson|1971|Science|978-1-10071
+182|Advanced Science Vol 82|Mary Johnson|1981|Science|978-1-10081
+192|Advanced Science Vol 92|Mary Johnson|1991|Science|978-1-10091
+512|Advanced Technology Vol 12|Mary Johnson|1911|Technology|978-5-10011
+502|Advanced Technology Vol 2|Mary Johnson|1901|Technology|978-5-10001
+522|Advanced Technology Vol 22|Mary Johnson|1921|Technology|978-5-10021
+532|Advanced Technology Vol 32|Mary Johnson|1931|Technology|978-5-10031
+542|Advanced Technology Vol 42|Mary Johnson|1941|Technology|978-5-10041
+552|Advanced Technology Vol 52|Mary Johnson|1951|Technology|978-5-10051
+562|Advanced Technology Vol 62|Mary Johnson|1961|Technology|978-5-10061
+572|Advanced Technology Vol 72|Mary Johnson|1971|Technology|978-5-10071
+582|Advanced Technology Vol 82|Mary Johnson|1981|Technology|978-5-10081
+592|Advanced Technology Vol 92|Mary Johnson|1991|Technology|978-5-10091
+618|Exploring Art Vol 18|Lisa Anderson|1917|Art|978-6-10017
+628|Exploring Art Vol 28|Lisa Anderson|1927|Art|978-6-10027
+638|Exploring Art Vol 38|Lisa Anderson|1937|Art|978-6-10037
+648|Exploring Art Vol 48|Lisa Anderson|1947|Art|978-6-10047
+658|Exploring Art Vol 58|Lisa Anderson|1957|Art|978-6-10057
+668|Exploring Art Vol 68|Lisa Anderson|1967|Art|978-6-10067
+678|Exploring Art Vol 78|Lisa Anderson|1977|Art|978-6-10077
+608|Exploring Art Vol 8|Lisa Anderson|1907|Art|978-6-10007
+688|Exploring Art Vol 88|Lisa Anderson|1987|Art|978-6-10087
+698|Exploring Art Vol 98|Lisa Anderson|1997|Art|978-6-10097
+718|Exploring Biography Vol 18|Lisa Anderson|1917|Biography|978-7-10017
+728|Exploring Biography Vol 28|Lisa Anderson|1927|Biography|978-7-10027
+738|Exploring Biography Vol 38|Lisa Anderson|1937|Biography|978-7-10037
+748|Exploring Biography Vol 48|Lisa Anderson|1947|Biography|978-7-10047
+758|Exploring Biography Vol 58|Lisa Anderson|1957|Biography|978-7-10057
+768|Exploring Biography Vol 68|Lisa Anderson|1967|Biography|978-7-10067
+778|Exploring Biography Vol 78|Lisa Anderson|1977|Biography|978-7-10077
+708|Exploring Biography Vol 8|Lisa Anderson|1907|Biography|978-7-10007
+788|Exploring Biography Vol 88|Lisa Anderson|1987|Biography|978-7-10087
+798|Exploring Biography Vol 98|Lisa Anderson|1997|Biography|978-7-10097
+918|Exploring Economics Vol 18|Lisa Anderson|1917|Economics|978-9-10017
+928|Exploring Economics Vol 28|Lisa Anderson|1927|Economics|978-9-10027
+938|Exploring Economics Vol 38|Lisa Anderson|1937|Economics|978-9-10037
+948|Exploring Economics Vol 48|Lisa Anderson|1947|Economics|978-9-10047
+958|Exploring Economics Vol 58|Lisa Anderson|1957|Economics|978-9-10057
+968|Exploring Economics Vol 68|Lisa Anderson|1967|Economics|978-9-10067
+978|Exploring Economics Vol 78|Lisa Anderson|1977|Economics|978-9-10077
+908|Exploring Economics Vol 8|Lisa Anderson|1907|Economics|978-9-10007
+988|Exploring Economics Vol 88|Lisa Anderson|1987|Economics|978-9-10087
+998|Exploring Economics Vol 98|Lisa Anderson|1997|Economics|978-9-10097
+18|Exploring History Vol 18|Lisa Anderson|1917|History|978-0-10017
+28|Exploring History Vol 28|Lisa Anderson|1927|History|978-0-10027
+38|Exploring History Vol 38|Lisa Anderson|1937|History|978-0-10037
+48|Exploring History Vol 48|Lisa Anderson|1947|History|978-0-10047
+58|Exploring History Vol 58|Lisa Anderson|1957|History|978-0-10057
+68|Exploring History Vol 68|Lisa Anderson|1967|History|978-0-10067
+78|Exploring History Vol 78|Lisa Anderson|1977|History|978-0-10077
+8|Exploring History Vol 8|Lisa Anderson|1907|History|978-0-10007
+88|Exploring History Vol 88|Lisa Anderson|1987|History|978-0-10087
+98|Exploring History Vol 98|Lisa Anderson|1997|History|978-0-10097
+318|Exploring Literature Vol 18|Lisa Anderson|1917|Literature|978-3-10017
+328|Exploring Literature Vol 28|Lisa Anderson|1927|Literature|978-3-10027
+338|Exploring Literature Vol 38|Lisa Anderson|1937|Literature|978-3-10037
+348|Exploring Literature Vol 48|Lisa Anderson|1947|Literature|978-3-10047
+358|Exploring Literature Vol 58|Lisa Anderson|1957|Literature|978-3-10057
+368|Exploring Literature Vol 68|Lisa Anderson|1967|Literature|978-3-10067
+378|Exploring Literature Vol 78|Lisa Anderson|1977|Literature|978-3-10077
+308|Exploring Literature Vol 8|Lisa Anderson|1907|Literature|978-3-10007
+388|Exploring Literature Vol 88|Lisa Anderson|1987|Literature|978-3-10087
+398|Exploring Literature Vol 98|Lisa Anderson|1997|Literature|978-3-10097
+218|Exploring Mathematics Vol 18|Lisa Anderson|1917|Mathematics|978-2-10017
+228|Exploring Mathematics Vol 28|Lisa Anderson|1927|Mathematics|978-2-10027
+238|Exploring Mathematics Vol 38|Lisa Anderson|1937|Mathematics|978-2-10037
+248|Exploring Mathematics Vol 48|Lisa Anderson|1947|Mathematics|978-2-10047
+258|Exploring Mathematics Vol 58|Lisa Anderson|1957|Mathematics|978-2-10057
+268|Exploring Mathematics Vol 68|Lisa Anderson|1967|Mathematics|978-2-10067
+278|Exploring Mathematics Vol 78|Lisa Anderson|1977|Mathematics|978-2-10077
+208|Exploring Mathematics Vol 8|Lisa Anderson|1907|Mathematics|978-2-10007
+288|Exploring Mathematics Vol 88|Lisa Anderson|1987|Mathematics|978-2-10087
+298|Exploring Mathematics Vol 98|Lisa Anderson|1997|Mathematics|978-2-10097
+418|Exploring Philosophy Vol 18|Lisa Anderson|1917|Philosophy|978-4-10017
+428|Exploring Philosophy Vol 28|Lisa Anderson|1927|Philosophy|978-4-10027
+438|Exploring Philosophy Vol 38|Lisa Anderson|1937|Philosophy|978-4-10037
+448|Exploring Philosophy Vol 48|Lisa Anderson|1947|Philosophy|978-4-10047
+458|Exploring Philosophy Vol 58|Lisa Anderson|1957|Philosophy|978-4-10057
+468|Exploring Philosophy Vol 68|Lisa Anderson|1967|Philosophy|978-4-10067
+478|Exploring Philosophy Vol 78|Lisa Anderson|1977|Philosophy|978-4-10077
+408|Exploring Philosophy Vol 8|Lisa Anderson|1907|Philosophy|978-4-10007
+488|Exploring Philosophy Vol 88|Lisa Anderson|1987|Philosophy|978-4-10087
+498|Exploring Philosophy Vol 98|Lisa Anderson|1997|Philosophy|978-4-10097
+818|Exploring Psychology Vol 18|Lisa Anderson|1917|Psychology|978-8-10017
+828|Exploring Psychology Vol 28|Lisa Anderson|1927|Psychology|978-8-10027
+838|Exploring Psychology Vol 38|Lisa Anderson|1937|Psychology|978-8-10037
+848|Exploring Psychology Vol 48|Lisa Anderson|1947|Psychology|978-8-10047
+858|Exploring Psychology Vol 58|Lisa Anderson|1957|Psychology|978-8-10057
+868|Exploring Psychology Vol 68|Lisa Anderson|1967|Psychology|978-8-10067
+878|Exploring Psychology Vol 78|Lisa Anderson|1977|Psychology|978-8-10077
+808|Exploring Psychology Vol 8|Lisa Anderson|1907|Psychology|978-8-10007
+888|Exploring Psychology Vol 88|Lisa Anderson|1987|Psychology|978-8-10087
+898|Exploring Psychology Vol 98|Lisa Anderson|1997|Psychology|978-8-10097
+118|Exploring Science Vol 18|Lisa Anderson|1917|Science|978-1-10017
+128|Exploring Science Vol 28|Lisa Anderson|1927|Science|978-1-10027
+138|Exploring Science Vol 38|Lisa Anderson|1937|Science|978-1-10037
+148|Exploring Science Vol 48|Lisa Anderson|1947|Science|978-1-10047
+158|Exploring Science Vol 58|Lisa Anderson|1957|Science|978-1-10057
+168|Exploring Science Vol 68|Lisa Anderson|1967|Science|978-1-10067
+178|Exploring Science Vol 78|Lisa Anderson|1977|Science|978-1-10077
+108|Exploring Science Vol 8|Lisa Anderson|1907|Science|978-1-10007
+188|Exploring Science Vol 88|Lisa Anderson|1987|Science|978-1-10087
+198|Exploring Science Vol 98|Lisa Anderson|1997|Science|978-1-10097
+518|Exploring Technology Vol 18|Lisa Anderson|1917|Technology|978-5-10017
+528|Exploring Technology Vol 28|Lisa Anderson|1927|Technology|978-5-10027
+538|Exploring Technology Vol 38|Lisa Anderson|1937|Technology|978-5-10037
+548|Exploring Technology Vol 48|Lisa Anderson|1947|Technology|978-5-10047
+558|Exploring Technology Vol 58|Lisa Anderson|1957|Technology|978-5-10057
+568|Exploring Technology Vol 68|Lisa Anderson|1967|Technology|978-5-10067
+578|Exploring Technology Vol 78|Lisa Anderson|1977|Technology|978-5-10077
+508|Exploring Technology Vol 8|Lisa Anderson|1907|Technology|978-5-10007
+588|Exploring Technology Vol 88|Lisa Anderson|1987|Technology|978-5-10087
+598|Exploring Technology Vol 98|Lisa Anderson|1997|Technology|978-5-10097
+615|Fundamentals of Art Vol 15|Michael Jones|1914|Art|978-6-10014
+625|Fundamentals of Art Vol 25|Michael Jones|1924|Art|978-6-10024
+635|Fundamentals of Art Vol 35|Michael Jones|1934|Art|978-6-10034
+645|Fundamentals of Art Vol 45|Michael Jones|1944|Art|978-6-10044
+605|Fundamentals of Art Vol 5|Michael Jones|1904|Art|978-6-10004
+655|Fundamentals of Art Vol 55|Michael Jones|1954|Art|978-6-10054
+665|Fundamentals of Art Vol 65|Michael Jones|1964|Art|978-6-10064
+675|Fundamentals of Art Vol 75|Michael Jones|1974|Art|978-6-10074
+685|Fundamentals of Art Vol 85|Michael Jones|1984|Art|978-6-10084
+695|Fundamentals of Art Vol 95|Michael Jones|1994|Art|978-6-10094
+715|Fundamentals of Biography Vol 15|Michael Jones|1914|Biography|978-7-10014
+725|Fundamentals of Biography Vol 25|Michael Jones|1924|Biography|978-7-10024
+735|Fundamentals of Biography Vol 35|Michael Jones|1934|Biography|978-7-10034
+745|Fundamentals of Biography Vol 45|Michael Jones|1944|Biography|978-7-10044
+705|Fundamentals of Biography Vol 5|Michael Jones|1904|Biography|978-7-10004
+755|Fundamentals of Biography Vol 55|Michael Jones|1954|Biography|978-7-10054
+765|Fundamentals of Biography Vol 65|Michael Jones|1964|Biography|978-7-10064
+775|Fundamentals of Biography Vol 75|Michael Jones|1974|Biography|978-7-10074
+785|Fundamentals of Biography Vol 85|Michael Jones|1984|Biography|978-7-10084
+795|Fundamentals of Biography Vol 95|Michael Jones|1994|Biography|978-7-10094
+915|Fundamentals of Economics Vol 15|Michael Jones|1914|Economics|978-9-10014
+925|Fundamentals of Economics Vol 25|Michael Jones|1924|Economics|978-9-10024
+935|Fundamentals of Economics Vol 35|Michael Jones|1934|Economics|978-9-10034
+945|Fundamentals of Economics Vol 45|Michael Jones|1944|Economics|978-9-10044
+905|Fundamentals of Economics Vol 5|Michael Jones|1904|Economics|978-9-10004
+955|Fundamentals of Economics Vol 55|Michael Jones|1954|Economics|978-9-10054
+965|Fundamentals of Economics Vol 65|Michael Jones|1964|Economics|978-9-10064
+975|Fundamentals of Economics Vol 75|Michael Jones|1974|Economics|978-9-10074
+985|Fundamentals of Economics Vol 85|Michael Jones|1984|Economics|978-9-10084
+995|Fundamentals of Economics Vol 95|Michael Jones|1994|Economics|978-9-10094
+15|Fundamentals of History Vol 15|Michael Jones|1914|History|978-0-10014
+25|Fundamentals of History Vol 25|Michael Jones|1924|History|978-0-10024
+35|Fundamentals of History Vol 35|Michael Jones|1934|History|978-0-10034
+45|Fundamentals of History Vol 45|Michael Jones|1944|History|978-0-10044
+5|Fundamentals of History Vol 5|Michael Jones|1904|History|978-0-10004
+55|Fundamentals of History Vol 55|Michael Jones|1954|History|978-0-10054
+65|Fundamentals of History Vol 65|Michael Jones|1964|History|978-0-10064
+75|Fundamentals of History Vol 75|Michael Jones|1974|History|978-0-10074
+85|Fundamentals of History Vol 85|Michael Jones|1984|History|978-0-10084
+95|Fundamentals of History Vol 95|Michael Jones|1994|History|978-0-10094
+315|Fundamentals of Literature Vol 15|Michael Jones|1914|Literature|978-3-10014
+325|Fundamentals of Literature Vol 25|Michael Jones|1924|Literature|978-3-10024
+335|Fundamentals of Literature Vol 35|Michael Jones|1934|Literature|978-3-10034
+345|Fundamentals of Literature Vol 45|Michael Jones|1944|Literature|978-3-10044
+305|Fundamentals of Literature Vol 5|Michael Jones|1904|Literature|978-3-10004
+355|Fundamentals of Literature Vol 55|Michael Jones|1954|Literature|978-3-10054
+365|Fundamentals of Literature Vol 65|Michael Jones|1964|Literature|978-3-10064
+375|Fundamentals of Literature Vol 75|Michael Jones|1974|Literature|978-3-10074
+385|Fundamentals of Literature Vol 85|Michael Jones|1984|Literature|978-3-10084
+395|Fundamentals of Literature Vol 95|Michael Jones|1994|Literature|978-3-10094
+215|Fundamentals of Mathematics Vol 15|Michael Jones|1914|Mathematics|978-2-10014
+225|Fundamentals of Mathematics Vol 25|Michael Jones|1924|Mathematics|978-2-10024
+235|Fundamentals of Mathematics Vol 35|Michael Jones|1934|Mathematics|978-2-10034
+245|Fundamentals of Mathematics Vol 45|Michael Jones|1944|Mathematics|978-2-10044
+205|Fundamentals of Mathematics Vol 5|Michael Jones|1904|Mathematics|978-2-10004
+255|Fundamentals of Mathematics Vol 55|Michael Jones|1954|Mathematics|978-2-10054
+265|Fundamentals of Mathematics Vol 65|Michael Jones|1964|Mathematics|978-2-10064
+275|Fundamentals of Mathematics Vol 75|Michael Jones|1974|Mathematics|978-2-10074
+285|Fundamentals of Mathematics Vol 85|Michael Jones|1984|Mathematics|978-2-10084
+295|Fundamentals of Mathematics Vol 95|Michael Jones|1994|Mathematics|978-2-10094
+415|Fundamentals of Philosophy Vol 15|Michael Jones|1914|Philosophy|978-4-10014
+425|Fundamentals of Philosophy Vol 25|Michael Jones|1924|Philosophy|978-4-10024
+435|Fundamentals of Philosophy Vol 35|Michael Jones|1934|Philosophy|978-4-10034
+445|Fundamentals of Philosophy Vol 45|Michael Jones|1944|Philosophy|978-4-10044
+405|Fundamentals of Philosophy Vol 5|Michael Jones|1904|Philosophy|978-4-10004
+455|Fundamentals of Philosophy Vol 55|Michael Jones|1954|Philosophy|978-4-10054
+465|Fundamentals of Philosophy Vol 65|Michael Jones|1964|Philosophy|978-4-10064
+475|Fundamentals of Philosophy Vol 75|Michael Jones|1974|Philosophy|978-4-10074
+485|Fundamentals of Philosophy Vol 85|Michael Jones|1984|Philosophy|978-4-10084
+495|Fundamentals of Philosophy Vol 95|Michael Jones|1994|Philosophy|978-4-10094
+815|Fundamentals of Psychology Vol 15|Michael Jones|1914|Psychology|978-8-10014
+825|Fundamentals of Psychology Vol 25|Michael Jones|1924|Psychology|978-8-10024
+835|Fundamentals of Psychology Vol 35|Michael Jones|1934|Psychology|978-8-10034
+845|Fundamentals of Psychology Vol 45|Michael Jones|1944|Psychology|978-8-10044
+805|Fundamentals of Psychology Vol 5|Michael Jones|1904|Psychology|978-8-10004
+855|Fundamentals of Psychology Vol 55|Michael Jones|1954|Psychology|978-8-10054
+865|Fundamentals of Psychology Vol 65|Michael Jones|1964|Psychology|978-8-10064
+875|Fundamentals of Psychology Vol 75|Michael Jones|1974|Psychology|978-8-10074
+885|Fundamentals of Psychology Vol 85|Michael Jones|1984|Psychology|978-8-10084
+895|Fundamentals of Psychology Vol 95|Michael Jones|1994|Psychology|978-8-10094
+115|Fundamentals of Science Vol 15|Michael Jones|1914|Science|978-1-10014
+125|Fundamentals of Science Vol 25|Michael Jones|1924|Science|978-1-10024
+135|Fundamentals of Science Vol 35|Michael Jones|1934|Science|978-1-10034
+145|Fundamentals of Science Vol 45|Michael Jones|1944|Science|978-1-10044
+105|Fundamentals of Science Vol 5|Michael Jones|1904|Science|978-1-10004
+155|Fundamentals of Science Vol 55|Michael Jones|1954|Science|978-1-10054
+165|Fundamentals of Science Vol 65|Michael Jones|1964|Science|978-1-10064
+175|Fundamentals of Science Vol 75|Michael Jones|1974|Science|978-1-10074
+185|Fundamentals of Science Vol 85|Michael Jones|1984|Science|978-1-10084
+195|Fundamentals of Science Vol 95|Michael Jones|1994|Science|978-1-10094
+515|Fundamentals of Technology Vol 15|Michael Jones|1914|Technology|978-5-10014
+525|Fundamentals of Technology Vol 25|Michael Jones|1924|Technology|978-5-10024
+535|Fundamentals of Technology Vol 35|Michael Jones|1934|Technology|978-5-10034
+545|Fundamentals of Technology Vol 45|Michael Jones|1944|Technology|978-5-10044
+505|Fundamentals of Technology Vol 5|Michael Jones|1904|Technology|978-5-10004
+555|Fundamentals of Technology Vol 55|Michael Jones|1954|Technology|978-5-10054
+565|Fundamentals of Technology Vol 65|Michael Jones|1964|Technology|978-5-10064
+575|Fundamentals of Technology Vol 75|Michael Jones|1974|Technology|978-5-10074
+585|Fundamentals of Technology Vol 85|Michael Jones|1984|Technology|978-5-10084
+595|Fundamentals of Technology Vol 95|Michael Jones|1994|Technology|978-5-10094
+601|Introduction to Art Vol 1|John Smith|1900|Art|978-6-10000
+611|Introduction to Art Vol 11|John Smith|1910|Art|978-6-10010
+621|Introduction to Art Vol 21|John Smith|1920|Art|978-6-10020
+631|Introduction to Art Vol 31|John Smith|1930|Art|978-6-10030
+641|Introduction to Art Vol 41|John Smith|1940|Art|978-6-10040
+651|Introduction to Art Vol 51|John Smith|1950|Art|978-6-10050
+661|Introduction to Art Vol 61|John Smith|1960|Art|978-6-10060
+671|Introduction to Art Vol 71|John Smith|1970|Art|978-6-10070
+681|Introduction to Art Vol 81|John Smith|1980|Art|978-6-10080
+691|Introduction to Art Vol 91|John Smith|1990|Art|978-6-10090
+701|Introduction to Biography Vol 1|John Smith|1900|Biography|978-7-10000
+711|Introduction to Biography Vol 11|John Smith|1910|Biography|978-7-10010
+721|Introduction to Biography Vol 21|John Smith|1920|Biography|978-7-10020
+731|Introduction to Biography Vol 31|John Smith|1930|Biography|978-7-10030
+741|Introduction to Biography Vol 41|John Smith|1940|Biography|978-7-10040
+751|Introduction to Biography Vol 51|John Smith|1950|Biography|978-7-10050
+761|Introduction to Biography Vol 61|John Smith|1960|Biography|978-7-10060
+771|Introduction to Biography Vol 71|John Smith|1970|Biography|978-7-10070
+781|Introduction to Biography Vol 81|John Smith|1980|Biography|978-7-10080
+791|Introduction to Biography Vol 91|John Smith|1990|Biography|978-7-10090
+901|Introduction to Economics Vol 1|John Smith|1900|Economics|978-9-10000
+911|Introduction to Economics Vol 11|John Smith|1910|Economics|978-9-10010
+921|Introduction to Economics Vol 21|John Smith|1920|Economics|978-9-10020
+931|Introduction to Economics Vol 31|John Smith|1930|Economics|978-9-10030
+941|Introduction to Economics Vol 41|John Smith|1940|Economics|978-9-10040
+951|Introduction to Economics Vol 51|John Smith|1950|Economics|978-9-10050
+961|Introduction to Economics Vol 61|John Smith|1960|Economics|978-9-10060
+971|Introduction to Economics Vol 71|John Smith|1970|Economics|978-9-10070
+981|Introduction to Economics Vol 81|John Smith|1980|Economics|978-9-10080
+991|Introduction to Economics Vol 91|John Smith|1990|Economics|978-9-10090
+1|Introduction to History Vol 1|John Smith|1900|History|978-0-10000
+11|Introduction to History Vol 11|John Smith|1910|History|978-0-10010
+21|Introduction to History Vol 21|John Smith|1920|History|978-0-10020
+31|Introduction to History Vol 31|John Smith|1930|History|978-0-10030
+41|Introduction to History Vol 41|John Smith|1940|History|978-0-10040
+51|Introduction to History Vol 51|John Smith|1950|History|978-0-10050
+61|Introduction to History Vol 61|John Smith|1960|History|978-0-10060
+71|Introduction to History Vol 71|John Smith|1970|History|978-0-10070
+81|Introduction to History Vol 81|John Smith|1980|History|978-0-10080
+91|Introduction to History Vol 91|John Smith|1990|History|978-0-10090
+301|Introduction to Literature Vol 1|John Smith|1900|Literature|978-3-10000
+311|Introduction to Literature Vol 11|John Smith|1910|Literature|978-3-10010
+321|Introduction to Literature Vol 21|John Smith|1920|Literature|978-3-10020
+331|Introduction to Literature Vol 31|John Smith|1930|Literature|978-3-10030
+341|Introduction to Literature Vol 41|John Smith|1940|Literature|978-3-10040
+351|Introduction to Literature Vol 51|John Smith|1950|Literature|978-3-10050
+361|Introduction to Literature Vol 61|John Smith|1960|Literature|978-3-10060
+371|Introduction to Literature Vol 71|John Smith|1970|Literature|978-3-10070
+381|Introduction to Literature Vol 81|John Smith|1980|Literature|978-3-10080
+391|Introduction to Literature Vol 91|John Smith|1990|Literature|978-3-10090
+201|Introduction to Mathematics Vol 1|John Smith|1900|Mathematics|978-2-10000
+211|Introduction to Mathematics Vol 11|John Smith|1910|Mathematics|978-2-10010
+221|Introduction to Mathematics Vol 21|John Smith|1920|Mathematics|978-2-10020
+231|Introduction to Mathematics Vol 31|John Smith|1930|Mathematics|978-2-10030
+241|Introduction to Mathematics Vol 41|John Smith|1940|Mathematics|978-2-10040
+251|Introduction to Mathematics Vol 51|John Smith|1950|Mathematics|978-2-10050
+261|Introduction to Mathematics Vol 61|John Smith|1960|Mathematics|978-2-10060
+271|Introduction to Mathematics Vol 71|John Smith|1970|Mathematics|978-2-10070
+281|Introduction to Mathematics Vol 81|John Smith|1980|Mathematics|978-2-10080
+291|Introduction to Mathematics Vol 91|John Smith|1990|Mathematics|978-2-10090
+401|Introduction to Philosophy Vol 1|John Smith|1900|Philosophy|978-4-10000
+411|Introduction to Philosophy Vol 11|John Smith|1910|Philosophy|978-4-10010
+421|Introduction to Philosophy Vol 21|John Smith|1920|Philosophy|978-4-10020
+431|Introduction to Philosophy Vol 31|John Smith|1930|Philosophy|978-4-10030
+441|Introduction to Philosophy Vol 41|John Smith|1940|Philosophy|978-4-10040
+451|Introduction to Philosophy Vol 51|John Smith|1950|Philosophy|978-4-10050
+461|Introduction to Philosophy Vol 61|John Smith|1960|Philosophy|978-4-10060
+471|Introduction to Philosophy Vol 71|John Smith|1970|Philosophy|978-4-10070
+481|Introduction to Philosophy Vol 81|John Smith|1980|Philosophy|978-4-10080
+491|Introduction to Philosophy Vol 91|John Smith|1990|Philosophy|978-4-10090
+801|Introduction to Psychology Vol 1|John Smith|1900|Psychology|978-8-10000
+811|Introduction to Psychology Vol 11|John Smith|1910|Psychology|978-8-10010
+821|Introduction to Psychology Vol 21|John Smith|1920|Psychology|978-8-10020
+831|Introduction to Psychology Vol 31|John Smith|1930|Psychology|978-8-10030
+841|Introduction to Psychology Vol 41|John Smith|1940|Psychology|978-8-10040
+851|Introduction to Psychology Vol 51|John Smith|1950|Psychology|978-8-10050
+861|Introduction to Psychology Vol 61|John Smith|1960|Psychology|978-8-10060
+871|Introduction to Psychology Vol 71|John Smith|1970|Psychology|978-8-10070
+881|Introduction to Psychology Vol 81|John Smith|1980|Psychology|978-8-10080
+891|Introduction to Psychology Vol 91|John Smith|1990|Psychology|978-8-10090
+101|Introduction to Science Vol 1|John Smith|1900|Science|978-1-10000
+111|Introduction to Science Vol 11|John Smith|1910|Science|978-1-10010
+121|Introduction to Science Vol 21|John Smith|1920|Science|978-1-10020
+131|Introduction to Science Vol 31|John Smith|1930|Science|978-1-10030
+141|Introduction to Science Vol 41|John Smith|1940|Science|978-1-10040
+151|Introduction to Science Vol 51|John Smith|1950|Science|978-1-10050
+161|Introduction to Science Vol 61|John Smith|1960|Science|978-1-10060
+171|Introduction to Science Vol 71|John Smith|1970|Science|978-1-10070
+181|Introduction to Science Vol 81|John Smith|1980|Science|978-1-10080
+191|Introduction to Science Vol 91|John Smith|1990|Science|978-1-10090
+501|Introduction to Technology Vol 1|John Smith|1900|Technology|978-5-10000
+511|Introduction to Technology Vol 11|John Smith|1910|Technology|978-5-10010
+521|Introduction to Technology Vol 21|John Smith|1920|Technology|978-5-10020
+531|Introduction to Technology Vol 31|John Smith|1930|Technology|978-5-10030
+541|Introduction to Technology Vol 41|John Smith|1940|Technology|978-5-10040
+551|Introduction to Technology Vol 51|John Smith|1950|Technology|978-5-10050
+561|Introduction to Technology Vol 61|John Smith|1960|Technology|978-5-10060
+571|Introduction to Technology Vol 71|John Smith|1970|Technology|978-5-10070
+581|Introduction to Technology Vol 81|John Smith|1980|Technology|978-5-10080
+591|Introduction to Technology Vol 91|John Smith|1990|Technology|978-5-10090
+614|Mastering Art Vol 14|Sarah Brown|1913|Art|978-6-10013
+624|Mastering Art Vol 24|Sarah Brown|1923|Art|978-6-10023
+634|Mastering Art Vol 34|Sarah Brown|1933|Art|978-6-10033
+604|Mastering Art Vol 4|Sarah Brown|1903|Art|978-6-10003
+644|Mastering Art Vol 44|Sarah Brown|1943|Art|978-6-10043
+654|Mastering Art Vol 54|Sarah Brown|1953|Art|978-6-10053
+664|Mastering Art Vol 64|Sarah Brown|1963|Art|978-6-10063
+674|Mastering Art Vol 74|Sarah Brown|1973|Art|978-6-10073
+684|Mastering Art Vol 84|Sarah Brown|1983|Art|978-6-10083
+694|Mastering Art Vol 94|Sarah Brown|1993|Art|978-6-10093
+714|Mastering Biography Vol 14|Sarah Brown|1913|Biography|978-7-10013
+724|Mastering Biography Vol 24|Sarah Brown|1923|Biography|978-7-10023
+734|Mastering Biography Vol 34|Sarah Brown|1933|Biography|978-7-10033
+704|Mastering Biography Vol 4|Sarah Brown|1903|Biography|978-7-10003
+744|Mastering Biography Vol 44|Sarah Brown|1943|Biography|978-7-10043
+754|Mastering Biography Vol 54|Sarah Brown|1953|Biography|978-7-10053
+764|Mastering Biography Vol 64|Sarah Brown|1963|Biography|978-7-10063
+774|Mastering Biography Vol 74|Sarah Brown|1973|Biography|978-7-10073
+784|Mastering Biography Vol 84|Sarah Brown|1983|Biography|978-7-10083
+794|Mastering Biography Vol 94|Sarah Brown|1993|Biography|978-7-10093
+914|Mastering Economics Vol 14|Sarah Brown|1913|Economics|978-9-10013
+924|Mastering Economics Vol 24|Sarah Brown|1923|Economics|978-9-10023
+934|Mastering Economics Vol 34|Sarah Brown|1933|Economics|978-9-10033
+904|Mastering Economics Vol 4|Sarah Brown|1903|Economics|978-9-10003
+944|Mastering Economics Vol 44|Sarah Brown|1943|Economics|978-9-10043
+954|Mastering Economics Vol 54|Sarah Brown|1953|Economics|978-9-10053
+964|Mastering Economics Vol 64|Sarah Brown|1963|Economics|978-9-10063
+974|Mastering Economics Vol 74|Sarah Brown|1973|Economics|978-9-10073
+984|Mastering Economics Vol 84|Sarah Brown|1983|Economics|978-9-10083
+994|Mastering Economics Vol 94|Sarah Brown|1993|Economics|978-9-10093
+14|Mastering History Vol 14|Sarah Brown|1913|History|978-0-10013
+24|Mastering History Vol 24|Sarah Brown|1923|History|978-0-10023
+34|Mastering History Vol 34|Sarah Brown|1933|History|978-0-10033
+4|Mastering History Vol 4|Sarah Brown|1903|History|978-0-10003
+44|Mastering History Vol 44|Sarah Brown|1943|History|978-0-10043
+54|Mastering History Vol 54|Sarah Brown|1953|History|978-0-10053
+64|Mastering History Vol 64|Sarah Brown|1963|History|978-0-10063
+74|Mastering History Vol 74|Sarah Brown|1973|History|978-0-10073
+84|Mastering History Vol 84|Sarah Brown|1983|History|978-0-10083
+94|Mastering History Vol 94|Sarah Brown|1993|History|978-0-10093
+314|Mastering Literature Vol 14|Sarah Brown|1913|Literature|978-3-10013
+324|Mastering Literature Vol 24|Sarah Brown|1923|Literature|978-3-10023
+334|Mastering Literature Vol 34|Sarah Brown|1933|Literature|978-3-10033
+304|Mastering Literature Vol 4|Sarah Brown|1903|Literature|978-3-10003
+344|Mastering Literature Vol 44|Sarah Brown|1943|Literature|978-3-10043
+354|Mastering Literature Vol 54|Sarah Brown|1953|Literature|978-3-10053
+364|Mastering Literature Vol 64|Sarah Brown|1963|Literature|978-3-10063
+374|Mastering Literature Vol 74|Sarah Brown|1973|Literature|978-3-10073
+384|Mastering Literature Vol 84|Sarah Brown|1983|Literature|978-3-10083
+394|Mastering Literature Vol 94|Sarah Brown|1993|Literature|978-3-10093
+214|Mastering Mathematics Vol 14|Sarah Brown|1913|Mathematics|978-2-10013
+224|Mastering Mathematics Vol 24|Sarah Brown|1923|Mathematics|978-2-10023
+234|Mastering Mathematics Vol 34|Sarah Brown|1933|Mathematics|978-2-10033
+204|Mastering Mathematics Vol 4|Sarah Brown|1903|Mathematics|978-2-10003
+244|Mastering Mathematics Vol 44|Sarah Brown|1943|Mathematics|978-2-10043
+254|Mastering Mathematics Vol 54|Sarah Brown|1953|Mathematics|978-2-10053
+264|Mastering Mathematics Vol 64|Sarah Brown|1963|Mathematics|978-2-10063
+274|Mastering Mathematics Vol 74|Sarah Brown|1973|Mathematics|978-2-10073
+284|Mastering Mathematics Vol 84|Sarah Brown|1983|Mathematics|978-2-10083
+294|Mastering Mathematics Vol 94|Sarah Brown|1993|Mathematics|978-2-10093
+414|Mastering Philosophy Vol 14|Sarah Brown|1913|Philosophy|978-4-10013
+424|Mastering Philosophy Vol 24|Sarah Brown|1923|Philosophy|978-4-10023
+434|Mastering Philosophy Vol 34|Sarah Brown|1933|Philosophy|978-4-10033
+404|Mastering Philosophy Vol 4|Sarah Brown|1903|Philosophy|978-4-10003
+444|Mastering Philosophy Vol 44|Sarah Brown|1943|Philosophy|978-4-10043
+454|Mastering Philosophy Vol 54|Sarah Brown|1953|Philosophy|978-4-10053
+464|Mastering Philosophy Vol 64|Sarah Brown|1963|Philosophy|978-4-10063
+474|Mastering Philosophy Vol 74|Sarah Brown|1973|Philosophy|978-4-10073
+484|Mastering Philosophy Vol 84|Sarah Brown|1983|Philosophy|978-4-10083
+494|Mastering Philosophy Vol 94|Sarah Brown|1993|Philosophy|978-4-10093
+814|Mastering Psychology Vol 14|Sarah Brown|1913|Psychology|978-8-10013
+824|Mastering Psychology Vol 24|Sarah Brown|1923|Psychology|978-8-10023
+834|Mastering Psychology Vol 34|Sarah Brown|1933|Psychology|978-8-10033
+804|Mastering Psychology Vol 4|Sarah Brown|1903|Psychology|978-8-10003
+844|Mastering Psychology Vol 44|Sarah Brown|1943|Psychology|978-8-10043
+854|Mastering Psychology Vol 54|Sarah Brown|1953|Psychology|978-8-10053
+864|Mastering Psychology Vol 64|Sarah Brown|1963|Psychology|978-8-10063
+874|Mastering Psychology Vol 74|Sarah Brown|1973|Psychology|978-8-10073
+884|Mastering Psychology Vol 84|Sarah Brown|1983|Psychology|978-8-10083
+894|Mastering Psychology Vol 94|Sarah Brown|1993|Psychology|978-8-10093
+114|Mastering Science Vol 14|Sarah Brown|1913|Science|978-1-10013
+124|Mastering Science Vol 24|Sarah Brown|1923|Science|978-1-10023
+134|Mastering Science Vol 34|Sarah Brown|1933|Science|978-1-10033
+104|Mastering Science Vol 4|Sarah Brown|1903|Science|978-1-10003
+144|Mastering Science Vol 44|Sarah Brown|1943|Science|978-1-10043
+154|Mastering Science Vol 54|Sarah Brown|1953|Science|978-1-10053
+164|Mastering Science Vol 64|Sarah Brown|1963|Science|978-1-10063
+174|Mastering Science Vol 74|Sarah Brown|1973|Science|978-1-10073
+184|Mastering Science Vol 84|Sarah Brown|1983|Science|978-1-10083
+194|Mastering Science Vol 94|Sarah Brown|1993|Science|978-1-10093
+514|Mastering Technology Vol 14|Sarah Brown|1913|Technology|978-5-10013
+524|Mastering Technology Vol 24|Sarah Brown|1923|Technology|978-5-10023
+534|Mastering Technology Vol 34|Sarah Brown|1933|Technology|978-5-10033
+504|Mastering Technology Vol 4|Sarah Brown|1903|Technology|978-5-10003
+544|Mastering Technology Vol 44|Sarah Brown|1943|Technology|978-5-10043
+554|Mastering Technology Vol 54|Sarah Brown|1953|Technology|978-5-10053
+564|Mastering Technology Vol 64|Sarah Brown|1963|Technology|978-5-10063
+574|Mastering Technology Vol 74|Sarah Brown|1973|Technology|978-5-10073
+584|Mastering Technology Vol 84|Sarah Brown|1983|Technology|978-5-10083
+594|Mastering Technology Vol 94|Sarah Brown|1993|Technology|978-5-10093
+616|The Art of Art Vol 16|Emma Davis|1915|Art|978-6-10015
+626|The Art of Art Vol 26|Emma Davis|1925|Art|978-6-10025
+636|The Art of Art Vol 36|Emma Davis|1935|Art|978-6-10035
+646|The Art of Art Vol 46|Emma Davis|1945|Art|978-6-10045
+656|The Art of Art Vol 56|Emma Davis|1955|Art|978-6-10055
+606|The Art of Art Vol 6|Emma Davis|1905|Art|978-6-10005
+666|The Art of Art Vol 66|Emma Davis|1965|Art|978-6-10065
+676|The Art of Art Vol 76|Emma Davis|1975|Art|978-6-10075
+686|The Art of Art Vol 86|Emma Davis|1985|Art|978-6-10085
+696|The Art of Art Vol 96|Emma Davis|1995|Art|978-6-10095
+716|The Art of Biography Vol 16|Emma Davis|1915|Biography|978-7-10015
+726|The Art of Biography Vol 26|Emma Davis|1925|Biography|978-7-10025
+736|The Art of Biography Vol 36|Emma Davis|1935|Biography|978-7-10035
+746|The Art of Biography Vol 46|Emma Davis|1945|Biography|978-7-10045
+756|The Art of Biography Vol 56|Emma Davis|1955|Biography|978-7-10055
+706|The Art of Biography Vol 6|Emma Davis|1905|Biography|978-7-10005
+766|The Art of Biography Vol 66|Emma Davis|1965|Biography|978-7-10065
+776|The Art of Biography Vol 76|Emma Davis|1975|Biography|978-7-10075
+786|The Art of Biography Vol 86|Emma Davis|1985|Biography|978-7-10085
+796|The Art of Biography Vol 96|Emma Davis|1995|Biography|978-7-10095
+916|The Art of Economics Vol 16|Emma Davis|1915|Economics|978-9-10015
+926|The Art of Economics Vol 26|Emma Davis|1925|Economics|978-9-10025
+936|The Art of Economics Vol 36|Emma Davis|1935|Economics|978-9-10035
+946|The Art of Economics Vol 46|Emma Davis|1945|Economics|978-9-10045
+956|The Art of Economics Vol 56|Emma Davis|1955|Economics|978-9-10055
+906|The Art of Economics Vol 6|Emma Davis|1905|Economics|978-9-10005
+966|The Art of Economics Vol 66|Emma Davis|1965|Economics|978-9-10065
+976|The Art of Economics Vol 76|Emma Davis|1975|Economics|978-9-10075
+986|The Art of Economics Vol 86|Emma Davis|1985|Economics|978-9-10085
+996|The Art of Economics Vol 96|Emma Davis|1995|Economics|978-9-10095
+16|The Art of History Vol 16|Emma Davis|1915|History|978-0-10015
+26|The Art of History Vol 26|Emma Davis|1925|History|978-0-10025
+36|The Art of History Vol 36|Emma Davis|1935|History|978-0-10035
+46|The Art of History Vol 46|Emma Davis|1945|History|978-0-10045
+56|The Art of History Vol 56|Emma Davis|1955|History|978-0-10055
+6|The Art of History Vol 6|Emma Davis|1905|History|978-0-10005
+66|The Art of History Vol 66|Emma Davis|1965|History|978-0-10065
+76|The Art of History Vol 76|Emma Davis|1975|History|978-0-10075
+86|The Art of History Vol 86|Emma Davis|1985|History|978-0-10085
+96|The Art of History Vol 96|Emma Davis|1995|History|978-0-10095
+316|The Art of Literature Vol 16|Emma Davis|1915|Literature|978-3-10015
+326|The Art of Literature Vol 26|Emma Davis|1925|Literature|978-3-10025
+336|The Art of Literature Vol 36|Emma Davis|1935|Literature|978-3-10035
+346|The Art of Literature Vol 46|Emma Davis|1945|Literature|978-3-10045
+356|The Art of Literature Vol 56|Emma Davis|1955|Literature|978-3-10055
+306|The Art of Literature Vol 6|Emma Davis|1905|Literature|978-3-10005
+366|The Art of Literature Vol 66|Emma Davis|1965|Literature|978-3-10065
+376|The Art of Literature Vol 76|Emma Davis|1975|Literature|978-3-10075
+386|The Art of Literature Vol 86|Emma Davis|1985|Literature|978-3-10085
+396|The Art of Literature Vol 96|Emma Davis|1995|Literature|978-3-10095
+216|The Art of Mathematics Vol 16|Emma Davis|1915|Mathematics|978-2-10015
+226|The Art of Mathematics Vol 26|Emma Davis|1925|Mathematics|978-2-10025
+236|The Art of Mathematics Vol 36|Emma Davis|1935|Mathematics|978-2-10035
+246|The Art of Mathematics Vol 46|Emma Davis|1945|Mathematics|978-2-10045
+256|The Art of Mathematics Vol 56|Emma Davis|1955|Mathematics|978-2-10055
+206|The Art of Mathematics Vol 6|Emma Davis|1905|Mathematics|978-2-10005
+266|The Art of Mathematics Vol 66|Emma Davis|1965|Mathematics|978-2-10065
+276|The Art of Mathematics Vol 76|Emma Davis|1975|Mathematics|978-2-10075
+286|The Art of Mathematics Vol 86|Emma Davis|1985|Mathematics|978-2-10085
+296|The Art of Mathematics Vol 96|Emma Davis|1995|Mathematics|978-2-10095
+416|The Art of Philosophy Vol 16|Emma Davis|1915|Philosophy|978-4-10015
+426|The Art of Philosophy Vol 26|Emma Davis|1925|Philosophy|978-4-10025
+436|The Art of Philosophy Vol 36|Emma Davis|1935|Philosophy|978-4-10035
+446|The Art of Philosophy Vol 46|Emma Davis|1945|Philosophy|978-4-10045
+456|The Art of Philosophy Vol 56|Emma Davis|1955|Philosophy|978-4-10055
+406|The Art of Philosophy Vol 6|Emma Davis|1905|Philosophy|978-4-10005
+466|The Art of Philosophy Vol 66|Emma Davis|1965|Philosophy|978-4-10065
+476|The Art of Philosophy Vol 76|Emma Davis|1975|Philosophy|978-4-10075
+486|The Art of Philosophy Vol 86|Emma Davis|1985|Philosophy|978-4-10085
+496|The Art of Philosophy Vol 96|Emma Davis|1995|Philosophy|978-4-10095
+816|The Art of Psychology Vol 16|Emma Davis|1915|Psychology|978-8-10015
+826|The Art of Psychology Vol 26|Emma Davis|1925|Psychology|978-8-10025
+836|The Art of Psychology Vol 36|Emma Davis|1935|Psychology|978-8-10035
+846|The Art of Psychology Vol 46|Emma Davis|1945|Psychology|978-8-10045
+856|The Art of Psychology Vol 56|Emma Davis|1955|Psychology|978-8-10055
+806|The Art of Psychology Vol 6|Emma Davis|1905|Psychology|978-8-10005
+866|The Art of Psychology Vol 66|Emma Davis|1965|Psychology|978-8-10065
+876|The Art of Psychology Vol 76|Emma Davis|1975|Psychology|978-8-10075
+886|The Art of Psychology Vol 86|Emma Davis|1985|Psychology|978-8-10085
+896|The Art of Psychology Vol 96|Emma Davis|1995|Psychology|978-8-10095
+116|The Art of Science Vol 16|Emma Davis|1915|Science|978-1-10015
+126|The Art of Science Vol 26|Emma Davis|1925|Science|978-1-10025
+136|The Art of Science Vol 36|Emma Davis|1935|Science|978-1-10035
+146|The Art of Science Vol 46|Emma Davis|1945|Science|978-1-10045
+156|The Art of Science Vol 56|Emma Davis|1955|Science|978-1-10055
+106|The Art of Science Vol 6|Emma Davis|1905|Science|978-1-10005
+166|The Art of Science Vol 66|Emma Davis|1965|Science|978-1-10065
+176|The Art of Science Vol 76|Emma Davis|1975|Science|978-1-10075
+186|The Art of Science Vol 86|Emma Davis|1985|Science|978-1-10085
+196|The Art of Science Vol 96|Emma Davis|1995|Science|978-1-10095
+516|The Art of Technology Vol 16|Emma Davis|1915|Technology|978-5-10015
+526|The Art of Technology Vol 26|Emma Davis|1925|Technology|978-5-10025
+536|The Art of Technology Vol 36|Emma Davis|1935|Technology|978-5-10035
+546|The Art of Technology Vol 46|Emma Davis|1945|Technology|978-5-10045
+556|The Art of Technology Vol 56|Emma Davis|1955|Technology|978-5-10055
+506|The Art of Technology Vol 6|Emma Davis|1905|Technology|978-5-10005
+566|The Art of Technology Vol 66|Emma Davis|1965|Technology|978-5-10065
+576|The Art of Technology Vol 76|Emma Davis|1975|Technology|978-5-10075
+586|The Art of Technology Vol 86|Emma Davis|1985|Technology|978-5-10085
+596|The Art of Technology Vol 96|Emma Davis|1995|Technology|978-5-10095
+613|The Complete Guide to Art Vol 13|David Williams|1912|Art|978-6-10012
+623|The Complete Guide to Art Vol 23|David Williams|1922|Art|978-6-10022
+603|The Complete Guide to Art Vol 3|David Williams|1902|Art|978-6-10002
+633|The Complete Guide to Art Vol 33|David Williams|1932|Art|978-6-10032
+643|The Complete Guide to Art Vol 43|David Williams|1942|Art|978-6-10042
+653|The Complete Guide to Art Vol 53|David Williams|1952|Art|978-6-10052
+663|The Complete Guide to Art Vol 63|David Williams|1962|Art|978-6-10062
+673|The Complete Guide to Art Vol 73|David Williams|1972|Art|978-6-10072
+683|The Complete Guide to Art Vol 83|David Williams|1982|Art|978-6-10082
+693|The Complete Guide to Art Vol 93|David Williams|1992|Art|978-6-10092
+713|The Complete Guide to Biography Vol 13|David Williams|1912|Biography|978-7-10012
+723|The Complete Guide to Biography Vol 23|David Williams|1922|Biography|978-7-10022
+703|The Complete Guide to Biography Vol 3|David Williams|1902|Biography|978-7-10002
+733|The Complete Guide to Biography Vol 33|David Williams|1932|Biography|978-7-10032
+743|The Complete Guide to Biography Vol 43|David Williams|1942|Biography|978-7-10042
+753|The Complete Guide to Biography Vol 53|David Williams|1952|Biography|978-7-10052
+763|The Complete Guide to Biography Vol 63|David Williams|1962|Biography|978-7-10062
+773|The Complete Guide to Biography Vol 73|David Williams|1972|Biography|978-7-10072
+783|The Complete Guide to Biography Vol 83|David Williams|1982|Biography|978-7-10082
+793|The Complete Guide to Biography Vol 93|David Williams|1992|Biography|978-7-10092
+913|The Complete Guide to Economics Vol 13|David Williams|1912|Economics|978-9-10012
+923|The Complete Guide to Economics Vol 23|David Williams|1922|Economics|978-9-10022
+903|The Complete Guide to Economics Vol 3|David Williams|1902|Economics|978-9-10002
+933|The Complete Guide to Economics Vol 33|David Williams|1932|Economics|978-9-10032
+943|The Complete Guide to Economics Vol 43|David Williams|1942|Economics|978-9-10042
+953|The Complete Guide to Economics Vol 53|David Williams|1952|Economics|978-9-10052
+963|The Complete Guide to Economics Vol 63|David Williams|1962|Economics|978-9-10062
+973|The Complete Guide to Economics Vol 73|David Williams|1972|Economics|978-9-10072
+983|The Complete Guide to Economics Vol 83|David Williams|1982|Economics|978-9-10082
+993|The Complete Guide to Economics Vol 93|David Williams|1992|Economics|978-9-10092
+13|The Complete Guide to History Vol 13|David Williams|1912|History|978-0-10012
+23|The Complete Guide to History Vol 23|David Williams|1922|History|978-0-10022
+3|The Complete Guide to History Vol 3|David Williams|1902|History|978-0-10002
+33|The Complete Guide to History Vol 33|David Williams|1932|History|978-0-10032
+43|The Complete Guide to History Vol 43|David Williams|1942|History|978-0-10042
+53|The Complete Guide to History Vol 53|David Williams|1952|History|978-0-10052
+63|The Complete Guide to History Vol 63|David Williams|1962|History|978-0-10062
+73|The Complete Guide to History Vol 73|David Williams|1972|History|978-0-10072
+83|The Complete Guide to History Vol 83|David Williams|1982|History|978-0-10082
+93|The Complete Guide to History Vol 93|David Williams|1992|History|978-0-10092
+313|The Complete Guide to Literature Vol 13|David Williams|1912|Literature|978-3-10012
+323|The Complete Guide to Literature Vol 23|David Williams|1922|Literature|978-3-10022
+303|The Complete Guide to Literature Vol 3|David Williams|1902|Literature|978-3-10002
+333|The Complete Guide to Literature Vol 33|David Williams|1932|Literature|978-3-10032
+343|The Complete Guide to Literature Vol 43|David Williams|1942|Literature|978-3-10042
+353|The Complete Guide to Literature Vol 53|David Williams|1952|Literature|978-3-10052
+363|The Complete Guide to Literature Vol 63|David Williams|1962|Literature|978-3-10062
+373|The Complete Guide to Literature Vol 73|David Williams|1972|Literature|978-3-10072
+383|The Complete Guide to Literature Vol 83|David Williams|1982|Literature|978-3-10082
+393|The Complete Guide to Literature Vol 93|David Williams|1992|Literature|978-3-10092
+213|The Complete Guide to Mathematics Vol 13|David Williams|1912|Mathematics|978-2-10012
+223|The Complete Guide to Mathematics Vol 23|David Williams|1922|Mathematics|978-2-10022
+203|The Complete Guide to Mathematics Vol 3|David Williams|1902|Mathematics|978-2-10002
+233|The Complete Guide to Mathematics Vol 33|David Williams|1932|Mathematics|978-2-10032
+243|The Complete Guide to Mathematics Vol 43|David Williams|1942|Mathematics|978-2-10042
+253|The Complete Guide to Mathematics Vol 53|David Williams|1952|Mathematics|978-2-10052
+263|The Complete Guide to Mathematics Vol 63|David Williams|1962|Mathematics|978-2-10062
+273|The Complete Guide to Mathematics Vol 73|David Williams|1972|Mathematics|978-2-10072
+283|The Complete Guide to Mathematics Vol 83|David Williams|1982|Mathematics|978-2-10082
+293|The Complete Guide to Mathematics Vol 93|David Williams|1992|Mathematics|978-2-10092
+413|The Complete Guide to Philosophy Vol 13|David Williams|1912|Philosophy|978-4-10012
+423|The Complete Guide to Philosophy Vol 23|David Williams|1922|Philosophy|978-4-10022
+403|The Complete Guide to Philosophy Vol 3|David Williams|1902|Philosophy|978-4-10002
+433|The Complete Guide to Philosophy Vol 33|David Williams|1932|Philosophy|978-4-10032
+443|The Complete Guide to Philosophy Vol 43|David Williams|1942|Philosophy|978-4-10042
+453|The Complete Guide to Philosophy Vol 53|David Williams|1952|Philosophy|978-4-10052
+463|The Complete Guide to Philosophy Vol 63|David Williams|1962|Philosophy|978-4-10062
+473|The Complete Guide to Philosophy Vol 73|David Williams|1972|Philosophy|978-4-10072
+483|The Complete Guide to Philosophy Vol 83|David Williams|1982|Philosophy|978-4-10082
+493|The Complete Guide to Philosophy Vol 93|David Williams|1992|Philosophy|978-4-10092
+813|The Complete Guide to Psychology Vol 13|David Williams|1912|Psychology|978-8-10012
+823|The Complete Guide to Psychology Vol 23|David Williams|1922|Psychology|978-8-10022
+803|The Complete Guide to Psychology Vol 3|David Williams|1902|Psychology|978-8-10002
+833|The Complete Guide to Psychology Vol 33|David Williams|1932|Psychology|978-8-10032
+843|The Complete Guide to Psychology Vol 43|David Williams|1942|Psychology|978-8-10042
+853|The Complete Guide to Psychology Vol 53|David Williams|1952|Psychology|978-8-10052
+863|The Complete Guide to Psychology Vol 63|David Williams|1962|Psychology|978-8-10062
+873|The Complete Guide to Psychology Vol 73|David Williams|1972|Psychology|978-8-10072
+883|The Complete Guide to Psychology Vol 83|David Williams|1982|Psychology|978-8-10082
+893|The Complete Guide to Psychology Vol 93|David Williams|1992|Psychology|978-8-10092
+113|The Complete Guide to Science Vol 13|David Williams|1912|Science|978-1-10012
+123|The Complete Guide to Science Vol 23|David Williams|1922|Science|978-1-10022
+103|The Complete Guide to Science Vol 3|David Williams|1902|Science|978-1-10002
+133|The Complete Guide to Science Vol 33|David Williams|1932|Science|978-1-10032
+143|The Complete Guide to Science Vol 43|David Williams|1942|Science|978-1-10042
+153|The Complete Guide to Science Vol 53|David Williams|1952|Science|978-1-10052
+163|The Complete Guide to Science Vol 63|David Williams|1962|Science|978-1-10062
+173|The Complete Guide to Science Vol 73|David Williams|1972|Science|978-1-10072
+183|The Complete Guide to Science Vol 83|David Williams|1982|Science|978-1-10082
+193|The Complete Guide to Science Vol 93|David Williams|1992|Science|978-1-10092
+513|The Complete Guide to Technology Vol 13|David Williams|1912|Technology|978-5-10012
+523|The Complete Guide to Technology Vol 23|David Williams|1922|Technology|978-5-10022
+503|The Complete Guide to Technology Vol 3|David Williams|1902|Technology|978-5-10002
+533|The Complete Guide to Technology Vol 33|David Williams|1932|Technology|978-5-10032
+543|The Complete Guide to Technology Vol 43|David Williams|1942|Technology|978-5-10042
+553|The Complete Guide to Technology Vol 53|David Williams|1952|Technology|978-5-10052
+563|The Complete Guide to Technology Vol 63|David Williams|1962|Technology|978-5-10062
+573|The Complete Guide to Technology Vol 73|David Williams|1972|Technology|978-5-10072
+583|The Complete Guide to Technology Vol 83|David Williams|1982|Technology|978-5-10082
+593|The Complete Guide to Technology Vol 93|David Williams|1992|Technology|978-5-10092
+619|The Science of Art Vol 19|Robert Taylor|1918|Art|978-6-10018
+629|The Science of Art Vol 29|Robert Taylor|1928|Art|978-6-10028
+639|The Science of Art Vol 39|Robert Taylor|1938|Art|978-6-10038
+649|The Science of Art Vol 49|Robert Taylor|1948|Art|978-6-10048
+659|The Science of Art Vol 59|Robert Taylor|1958|Art|978-6-10058
+669|The Science of Art Vol 69|Robert Taylor|1968|Art|978-6-10068
+679|The Science of Art Vol 79|Robert Taylor|1978|Art|978-6-10078
+689|The Science of Art Vol 89|Robert Taylor|1988|Art|978-6-10088
+609|The Science of Art Vol 9|Robert Taylor|1908|Art|978-6-10008
+699|The Science of Art Vol 99|Robert Taylor|1998|Art|978-6-10098
+719|The Science of Biography Vol 19|Robert Taylor|1918|Biography|978-7-10018
+729|The Science of Biography Vol 29|Robert Taylor|1928|Biography|978-7-10028
+739|The Science of Biography Vol 39|Robert Taylor|1938|Biography|978-7-10038
+749|The Science of Biography Vol 49|Robert Taylor|1948|Biography|978-7-10048
+759|The Science of Biography Vol 59|Robert Taylor|1958|Biography|978-7-10058
+769|The Science of Biography Vol 69|Robert Taylor|1968|Biography|978-7-10068
+779|The Science of Biography Vol 79|Robert Taylor|1978|Biography|978-7-10078
+789|The Science of Biography Vol 89|Robert Taylor|1988|Biography|978-7-10088
+709|The Science of Biography Vol 9|Robert Taylor|1908|Biography|978-7-10008
+799|The Science of Biography Vol 99|Robert Taylor|1998|Biography|978-7-10098
+919|The Science of Economics Vol 19|Robert Taylor|1918|Economics|978-9-10018
+929|The Science of Economics Vol 29|Robert Taylor|1928|Economics|978-9-10028
+939|The Science of Economics Vol 39|Robert Taylor|1938|Economics|978-9-10038
+949|The Science of Economics Vol 49|Robert Taylor|1948|Economics|978-9-10048
+959|The Science of Economics Vol 59|Robert Taylor|1958|Economics|978-9-10058
+969|The Science of Economics Vol 69|Robert Taylor|1968|Economics|978-9-10068
+979|The Science of Economics Vol 79|Robert Taylor|1978|Economics|978-9-10078
+989|The Science of Economics Vol 89|Robert Taylor|1988|Economics|978-9-10088
+909|The Science of Economics Vol 9|Robert Taylor|1908|Economics|978-9-10008
+999|The Science of Economics Vol 99|Robert Taylor|1998|Economics|978-9-10098
+19|The Science of History Vol 19|Robert Taylor|1918|History|978-0-10018
+29|The Science of History Vol 29|Robert Taylor|1928|History|978-0-10028
+39|The Science of History Vol 39|Robert Taylor|1938|History|978-0-10038
+49|The Science of History Vol 49|Robert Taylor|1948|History|978-0-10048
+59|The Science of History Vol 59|Robert Taylor|1958|History|978-0-10058
+69|The Science of History Vol 69|Robert Taylor|1968|History|978-0-10068
+79|The Science of History Vol 79|Robert Taylor|1978|History|978-0-10078
+89|The Science of History Vol 89|Robert Taylor|1988|History|978-0-10088
+9|The Science of History Vol 9|Robert Taylor|1908|History|978-0-10008
+99|The Science of History Vol 99|Robert Taylor|1998|History|978-0-10098
+319|The Science of Literature Vol 19|Robert Taylor|1918|Literature|978-3-10018
+329|The Science of Literature Vol 29|Robert Taylor|1928|Literature|978-3-10028
+339|The Science of Literature Vol 39|Robert Taylor|1938|Literature|978-3-10038
+349|The Science of Literature Vol 49|Robert Taylor|1948|Literature|978-3-10048
+359|The Science of Literature Vol 59|Robert Taylor|1958|Literature|978-3-10058
+369|The Science of Literature Vol 69|Robert Taylor|1968|Literature|978-3-10068
+379|The Science of Literature Vol 79|Robert Taylor|1978|Literature|978-3-10078
+389|The Science of Literature Vol 89|Robert Taylor|1988|Literature|978-3-10088
+309|The Science of Literature Vol 9|Robert Taylor|1908|Literature|978-3-10008
+399|The Science of Literature Vol 99|Robert Taylor|1998|Literature|978-3-10098
+219|The Science of Mathematics Vol 19|Robert Taylor|1918|Mathematics|978-2-10018
+229|The Science of Mathematics Vol 29|Robert Taylor|1928|Mathematics|978-2-10028
+239|The Science of Mathematics Vol 39|Robert Taylor|1938|Mathematics|978-2-10038
+249|The Science of Mathematics Vol 49|Robert Taylor|1948|Mathematics|978-2-10048
+259|The Science of Mathematics Vol 59|Robert Taylor|1958|Mathematics|978-2-10058
+269|The Science of Mathematics Vol 69|Robert Taylor|1968|Mathematics|978-2-10068
+279|The Science of Mathematics Vol 79|Robert Taylor|1978|Mathematics|978-2-10078
+289|The Science of Mathematics Vol 89|Robert Taylor|1988|Mathematics|978-2-10088
+209|The Science of Mathematics Vol 9|Robert Taylor|1908|Mathematics|978-2-10008
+299|The Science of Mathematics Vol 99|Robert Taylor|1998|Mathematics|978-2-10098
+419|The Science of Philosophy Vol 19|Robert Taylor|1918|Philosophy|978-4-10018
+429|The Science of Philosophy Vol 29|Robert Taylor|1928|Philosophy|978-4-10028
+439|The Science of Philosophy Vol 39|Robert Taylor|1938|Philosophy|978-4-10038
+449|The Science of Philosophy Vol 49|Robert Taylor|1948|Philosophy|978-4-10048
+459|The Science of Philosophy Vol 59|Robert Taylor|1958|Philosophy|978-4-10058
+469|The Science of Philosophy Vol 69|Robert Taylor|1968|Philosophy|978-4-10068
+479|The Science of Philosophy Vol 79|Robert Taylor|1978|Philosophy|978-4-10078
+489|The Science of Philosophy Vol 89|Robert Taylor|1988|Philosophy|978-4-10088
+409|The Science of Philosophy Vol 9|Robert Taylor|1908|Philosophy|978-4-10008
+499|The Science of Philosophy Vol 99|Robert Taylor|1998|Philosophy|978-4-10098
+819|The Science of Psychology Vol 19|Robert Taylor|1918|Psychology|978-8-10018
+829|The Science of Psychology Vol 29|Robert Taylor|1928|Psychology|978-8-10028
+839|The Science of Psychology Vol 39|Robert Taylor|1938|Psychology|978-8-10038
+849|The Science of Psychology Vol 49|Robert Taylor|1948|Psychology|978-8-10048
+859|The Science of Psychology Vol 59|Robert Taylor|1958|Psychology|978-8-10058
+869|The Science of Psychology Vol 69|Robert Taylor|1968|Psychology|978-8-10068
+879|The Science of Psychology Vol 79|Robert Taylor|1978|Psychology|978-8-10078
+889|The Science of Psychology Vol 89|Robert Taylor|1988|Psychology|978-8-10088
+809|The Science of Psychology Vol 9|Robert Taylor|1908|Psychology|978-8-10008
+899|The Science of Psychology Vol 99|Robert Taylor|1998|Psychology|978-8-10098
+119|The Science of Science Vol 19|Robert Taylor|1918|Science|978-1-10018
+129|The Science of Science Vol 29|Robert Taylor|1928|Science|978-1-10028
+139|The Science of Science Vol 39|Robert Taylor|1938|Science|978-1-10038
+149|The Science of Science Vol 49|Robert Taylor|1948|Science|978-1-10048
+159|The Science of Science Vol 59|Robert Taylor|1958|Science|978-1-10058
+169|The Science of Science Vol 69|Robert Taylor|1968|Science|978-1-10068
+179|The Science of Science Vol 79|Robert Taylor|1978|Science|978-1-10078
+189|The Science of Science Vol 89|Robert Taylor|1988|Science|978-1-10088
+109|The Science of Science Vol 9|Robert Taylor|1908|Science|978-1-10008
+199|The Science of Science Vol 99|Robert Taylor|1998|Science|978-1-10098
+519|The Science of Technology Vol 19|Robert Taylor|1918|Technology|978-5-10018
+529|The Science of Technology Vol 29|Robert Taylor|1928|Technology|978-5-10028
+539|The Science of Technology Vol 39|Robert Taylor|1938|Technology|978-5-10038
+549|The Science of Technology Vol 49|Robert Taylor|1948|Technology|978-5-10048
+559|The Science of Technology Vol 59|Robert Taylor|1958|Technology|978-5-10058
+569|The Science of Technology Vol 69|Robert Taylor|1968|Technology|978-5-10068
+579|The Science of Technology Vol 79|Robert Taylor|1978|Technology|978-5-10078
+589|The Science of Technology Vol 89|Robert Taylor|1988|Technology|978-5-10088
+509|The Science of Technology Vol 9|Robert Taylor|1908|Technology|978-5-10008
+599|The Science of Technology Vol 99|Robert Taylor|1998|Technology|978-5-10098
+617|Understanding Art Vol 17|James Wilson|1916|Art|978-6-10016
+627|Understanding Art Vol 27|James Wilson|1926|Art|978-6-10026
+637|Understanding Art Vol 37|James Wilson|1936|Art|978-6-10036
+647|Understanding Art Vol 47|James Wilson|1946|Art|978-6-10046
+657|Understanding Art Vol 57|James Wilson|1956|Art|978-6-10056
+667|Understanding Art Vol 67|James Wilson|1966|Art|978-6-10066
+607|Understanding Art Vol 7|James Wilson|1906|Art|978-6-10006
+677|Understanding Art Vol 77|James Wilson|1976|Art|978-6-10076
+687|Understanding Art Vol 87|James Wilson|1986|Art|978-6-10086
+697|Understanding Art Vol 97|James Wilson|1996|Art|978-6-10096
+717|Understanding Biography Vol 17|James Wilson|1916|Biography|978-7-10016
+727|Understanding Biography Vol 27|James Wilson|1926|Biography|978-7-10026
+737|Understanding Biography Vol 37|James Wilson|1936|Biography|978-7-10036
+747|Understanding Biography Vol 47|James Wilson|1946|Biography|978-7-10046
+757|Understanding Biography Vol 57|James Wilson|1956|Biography|978-7-10056
+767|Understanding Biography Vol 67|James Wilson|1966|Biography|978-7-10066
+707|Understanding Biography Vol 7|James Wilson|1906|Biography|978-7-10006
+777|Understanding Biography Vol 77|James Wilson|1976|Biography|978-7-10076
+787|Understanding Biography Vol 87|James Wilson|1986|Biography|978-7-10086
+797|Understanding Biography Vol 97|James Wilson|1996|Biography|978-7-10096
+917|Understanding Economics Vol 17|James Wilson|1916|Economics|978-9-10016
+927|Understanding Economics Vol 27|James Wilson|1926|Economics|978-9-10026
+937|Understanding Economics Vol 37|James Wilson|1936|Economics|978-9-10036
+947|Understanding Economics Vol 47|James Wilson|1946|Economics|978-9-10046
+957|Understanding Economics Vol 57|James Wilson|1956|Economics|978-9-10056
+967|Understanding Economics Vol 67|James Wilson|1966|Economics|978-9-10066
+907|Understanding Economics Vol 7|James Wilson|1906|Economics|978-9-10006
+977|Understanding Economics Vol 77|James Wilson|1976|Economics|978-9-10076
+987|Understanding Economics Vol 87|James Wilson|1986|Economics|978-9-10086
+997|Understanding Economics Vol 97|James Wilson|1996|Economics|978-9-10096
+17|Understanding History Vol 17|James Wilson|1916|History|978-0-10016
+27|Understanding History Vol 27|James Wilson|1926|History|978-0-10026
+37|Understanding History Vol 37|James Wilson|1936|History|978-0-10036
+47|Understanding History Vol 47|James Wilson|1946|History|978-0-10046
+57|Understanding History Vol 57|James Wilson|1956|History|978-0-10056
+67|Understanding History Vol 67|James Wilson|1966|History|978-0-10066
+7|Understanding History Vol 7|James Wilson|1906|History|978-0-10006
+77|Understanding History Vol 77|James Wilson|1976|History|978-0-10076
+87|Understanding History Vol 87|James Wilson|1986|History|978-0-10086
+97|Understanding History Vol 97|James Wilson|1996|History|978-0-10096
+317|Understanding Literature Vol 17|James Wilson|1916|Literature|978-3-10016
+327|Understanding Literature Vol 27|James Wilson|1926|Literature|978-3-10026
+337|Understanding Literature Vol 37|James Wilson|1936|Literature|978-3-10036
+347|Understanding Literature Vol 47|James Wilson|1946|Literature|978-3-10046
+357|Understanding Literature Vol 57|James Wilson|1956|Literature|978-3-10056
+367|Understanding Literature Vol 67|James Wilson|1966|Literature|978-3-10066
+307|Understanding Literature Vol 7|James Wilson|1906|Literature|978-3-10006
+377|Understanding Literature Vol 77|James Wilson|1976|Literature|978-3-10076
+387|Understanding Literature Vol 87|James Wilson|1986|Literature|978-3-10086
+397|Understanding Literature Vol 97|James Wilson|1996|Literature|978-3-10096
+217|Understanding Mathematics Vol 17|James Wilson|1916|Mathematics|978-2-10016
+227|Understanding Mathematics Vol 27|James Wilson|1926|Mathematics|978-2-10026
+237|Understanding Mathematics Vol 37|James Wilson|1936|Mathematics|978-2-10036
+247|Understanding Mathematics Vol 47|James Wilson|1946|Mathematics|978-2-10046
+257|Understanding Mathematics Vol 57|James Wilson|1956|Mathematics|978-2-10056
+267|Understanding Mathematics Vol 67|James Wilson|1966|Mathematics|978-2-10066
+207|Understanding Mathematics Vol 7|James Wilson|1906|Mathematics|978-2-10006
+277|Understanding Mathematics Vol 77|James Wilson|1976|Mathematics|978-2-10076
+287|Understanding Mathematics Vol 87|James Wilson|1986|Mathematics|978-2-10086
+297|Understanding Mathematics Vol 97|James Wilson|1996|Mathematics|978-2-10096
+417|Understanding Philosophy Vol 17|James Wilson|1916|Philosophy|978-4-10016
+427|Understanding Philosophy Vol 27|James Wilson|1926|Philosophy|978-4-10026
+437|Understanding Philosophy Vol 37|James Wilson|1936|Philosophy|978-4-10036
+447|Understanding Philosophy Vol 47|James Wilson|1946|Philosophy|978-4-10046
+457|Understanding Philosophy Vol 57|James Wilson|1956|Philosophy|978-4-10056
+467|Understanding Philosophy Vol 67|James Wilson|1966|Philosophy|978-4-10066
+407|Understanding Philosophy Vol 7|James Wilson|1906|Philosophy|978-4-10006
+477|Understanding Philosophy Vol 77|James Wilson|1976|Philosophy|978-4-10076
+487|Understanding Philosophy Vol 87|James Wilson|1986|Philosophy|978-4-10086
+497|Understanding Philosophy Vol 97|James Wilson|1996|Philosophy|978-4-10096
+817|Understanding Psychology Vol 17|James Wilson|1916|Psychology|978-8-10016
+827|Understanding Psychology Vol 27|James Wilson|1926|Psychology|978-8-10026
+837|Understanding Psychology Vol 37|James Wilson|1936|Psychology|978-8-10036
+847|Understanding Psychology Vol 47|James Wilson|1946|Psychology|978-8-10046
+857|Understanding Psychology Vol 57|James Wilson|1956|Psychology|978-8-10056
+867|Understanding Psychology Vol 67|James Wilson|1966|Psychology|978-8-10066
+807|Understanding Psychology Vol 7|James Wilson|1906|Psychology|978-8-10006
+877|Understanding Psychology Vol 77|James Wilson|1976|Psychology|978-8-10076
+887|Understanding Psychology Vol 87|James Wilson|1986|Psychology|978-8-10086
+897|Understanding Psychology Vol 97|James Wilson|1996|Psychology|978-8-10096
+117|Understanding Science Vol 17|James Wilson|1916|Science|978-1-10016
+127|Understanding Science Vol 27|James Wilson|1926|Science|978-1-10026
+137|Understanding Science Vol 37|James Wilson|1936|Science|978-1-10036
+147|Understanding Science Vol 47|James Wilson|1946|Science|978-1-10046
+157|Understanding Science Vol 57|James Wilson|1956|Science|978-1-10056
+167|Understanding Science Vol 67|James Wilson|1966|Science|978-1-10066
+107|Understanding Science Vol 7|James Wilson|1906|Science|978-1-10006
+177|Understanding Science Vol 77|James Wilson|1976|Science|978-1-10076
+187|Understanding Science Vol 87|James Wilson|1986|Science|978-1-10086
+197|Understanding Science Vol 97|James Wilson|1996|Science|978-1-10096
+517|Understanding Technology Vol 17|James Wilson|1916|Technology|978-5-10016
+527|Understanding Technology Vol 27|James Wilson|1926|Technology|978-5-10026
+537|Understanding Technology Vol 37|James Wilson|1936|Technology|978-5-10036
+547|Understanding Technology Vol 47|James Wilson|1946|Technology|978-5-10046
+557|Understanding Technology Vol 57|James Wilson|1956|Technology|978-5-10056
+567|Understanding Technology Vol 67|James Wilson|1966|Technology|978-5-10066
+507|Understanding Technology Vol 7|James Wilson|1906|Technology|978-5-10006
+577|Understanding Technology Vol 77|James Wilson|1976|Technology|978-5-10076
+587|Understanding Technology Vol 87|James Wilson|1986|Technology|978-5-10086
+597|Understanding Technology Vol 97|James Wilson|1996|Technology|978-5-10096
